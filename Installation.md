@@ -6,7 +6,7 @@ grading: just type "make && make install" in the sandbox/src directory
 to install the sandbox binary. This requires sudo access and will
 install a setuid binary.
 
-Bottlenose has been tested with WEBrick and Phusion Passenger.
+Bottlenose has been tested on Ubuntu 14.04 with WEBrick and Phusion Passenger.
 
 As a reminder, this is how you set up postgres:
 
