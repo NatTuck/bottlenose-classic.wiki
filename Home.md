@@ -1,4 +1,4 @@
 # Bottlenose Documentation
 
-* [Installation]
+* [[Installation]]
 * [[Automatic Backups|Backups]]
