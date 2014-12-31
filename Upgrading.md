@@ -4,6 +4,7 @@ Bottlenose doesn't have a stable development process, so upgrading isn't an espe
 
 In any case, here's the process:
 
+* export RAILS_ENV=production
 * cd ~/bottlenose
 * script/remote-backup
 * rake db:data:dump
@@ -19,6 +20,7 @@ In any case, here's the process:
 
 And here's how you revert when it breaks:
 
+* export RAILS_ENV=production
 * cd ~
 * mv bottlenose bottlenose-broken
 * mv bottlenose-that-worked bottlenose
