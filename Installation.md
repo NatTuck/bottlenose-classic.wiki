@@ -14,13 +14,13 @@
  * rvm install 2.2.0
  * rvm use --default 2.2.0
 * Install PostgreSQL
-
-    # apt-get install postgresql-9.1
-    # su - postgres
-    $ createuser bottlenose
-    Shall the new role be a superuser? (y/n) n
-    Shall the new role be allowed to create databases? (y/n) y
-    Shall the new role be allowed to create more new roles? (y/n) n
+ * sudo apt-get install postgresql-9.1
+* Create the bottlenose database user
+ * sudo su - postgres
+ * createuser bottlenose
+ * Shall the new role be a superuser? (y/n) n
+ * Shall the new role be allowed to create databases? (y/n) y
+ * Shall the new role be allowed to create more new roles? (y/n) n
 
 ## Installing Bottlenose
 
