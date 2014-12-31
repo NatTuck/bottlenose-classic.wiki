@@ -1,14 +1,19 @@
 # Bottlenose Installation
 
-Bottlenose can be installed as a standard Rails app with one
-additional step to support assignment submissions and automatic
-grading: just type "make && make install" in the sandbox/src directory
-to install the sandbox binary. This requires sudo access and will
-install a setuid binary.
+## Setting up the Server
 
-Bottlenose has been tested on Ubuntu 14.04 with Phusion Passenger.
-
-As a reminder, this is how you set up postgres:
+* Get an Ubuntu 14.04 server with root access. 
+ * Bottlenose is designed to run happily on a single VPS.
+ * You probably want at least 2GB of RAM and 20GB of disk space.
+* Install Passenger
+ * https://www.phusionpassenger.com/
+ * Your document root wants to be /home/user/bottlenose/public
+* Install RVM
+ * http://rvm.io/
+* Install the latest version of Ruby.
+ * rvm install 2.2.0
+ * rvm use --default 2.2.0
+* Install PostgreSQL
 
     # apt-get install postgresql-9.1
     # su - postgres
@@ -16,3 +21,24 @@ As a reminder, this is how you set up postgres:
     Shall the new role be a superuser? (y/n) n
     Shall the new role be allowed to create databases? (y/n) y
     Shall the new role be allowed to create more new roles? (y/n) n
+
+## Installing Bottlenose
+
+* cd ~
+* git clone https://github.com/NatTuck/bottlenose.git
+* cd bottlenose
+* bundle install
+* rake db:migrate
+* rake install
+* whenever -i
+
+## Configuring Bottlenose
+
+* Go to your Bottlenose URL in a browser.
+* Enter your email address in the "Lost your authentication link?" form.
+* Click the link in your email.
+* Click 'Settings'
+* Change the site email address from the default.
+* Set up server for [[Backups]]
+
+
