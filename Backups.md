@@ -14,14 +14,11 @@ Bottlenose will soon support automatic remote backups to a properly configured L
  * apt-get install openssh-server snapper
  * snapper create-config /home
  * chmod a+rx /home/.snapshots
-* Edit the /etc/snapper/configs/root
- * Change these: 
-  * ALLOW_USERS="your_user"
-  * NUMBER_CLEANUP="no"
-  * TIMELINE_CREATE="no"
- * Verify this one:
-  * TIMELINE_CLEANUP="yes"
- * Make sure the other TIMELINE_* options are reasonable.
+* Edit the /etc/snapper/configs/root and set / verify these settings:
+ * ALLOW_USERS="your_user"
+ * NUMBER_CLEANUP="no"
+ * TIMELINE_CREATE="no"
+ * TIMELINE_CLEANUP="yes"
 * Create an ssh key for the application account on your Bottlenose server.
 * Add that key to ~user/.ssh/authorized_keys on the backup server.
 
