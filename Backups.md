@@ -10,11 +10,10 @@ Bottlenose will soon support automatic remote backups to a properly configured L
 ** One root partition is fine, Ubuntu will create a @home subvolume for /home
 ** Creating a separate btrfs /home partition is fine too.
 ** Remember to make a swap partition, since btrfs doesn't play nice with swap files.
-
-      root# apt-get install openssh-server snapper
-      root# snapper create-config /home
-      root# chmod a+rx /home/.snapshots
-
+* Run these as root:
+** apt-get install openssh-server snapper
+** snapper create-config /home
+** chmod a+rx /home/.snapshots
 * Edit the /etc/snapper/configs/root
 
     // Edit these
