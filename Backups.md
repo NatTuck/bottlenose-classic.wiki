@@ -11,9 +11,9 @@ Bottlenose will soon support automatic remote backups to a properly configured L
 ** Creating a separate btrfs /home partition is fine too.
 ** Remember to make a swap partition, since btrfs doesn't play nice with swap files.
 
-    # apt-get install openssh-server snapper
-    # snapper create-config /home
-    # chmod a+rx /home/.snapshots
+    \# apt-get install openssh-server snapper
+    \# snapper create-config /home
+    \# chmod a+rx /home/.snapshots
 
 * Edit the /etc/snapper/configs/root
 
