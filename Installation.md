@@ -31,6 +31,8 @@
 * rake db:migrate
 * rake install
 * whenever -i
+* bundle exec rake assets:precompile
+* Restart Apache.
 
 ## Configuring Bottlenose
 
