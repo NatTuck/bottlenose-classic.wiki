@@ -6,8 +6,7 @@ In any case, here's the process:
 
 * cd ~/bottlenose
 * script/remote-backup
- * Or, if you don't have backups enabled:
- * rake db:data:dump
+* rake db:data:dump
 * cd ~
 * cp -r bottlenose bottlenose-that-worked
 * cd ~/bottlenose
