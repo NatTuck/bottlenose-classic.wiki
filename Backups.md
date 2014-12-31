@@ -22,7 +22,7 @@ Bottlenose will soon support automatic remote backups to a properly configured L
 * Create an ssh key for the application account on your Bottlenose server.
 * Add that key to ~user/.ssh/authorized_keys on the backup server.
 
-# Setup the Bottlenose server
+### Setup the Bottlenose server
 
 * Log in to Bottlenose as a site admin.
 * Click 'Settings'
