@@ -39,6 +39,6 @@
 * Click the link in your email.
 * Click 'Settings'
 * Change the site email address from the default.
-* Set up server for [[Backups]]
+* Set up a remote server for [[Backups]]
 
 
