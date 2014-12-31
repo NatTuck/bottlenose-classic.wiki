@@ -34,4 +34,6 @@ Bottlenose will soon support automatic remote backups to a properly configured L
 * Double check that the cronjob to run the backup process is set up by running "crontab -l"
   on the Bottlenose server as the bottlenose user.
 
-Note: Backing up multiple bottlenose instances to the same server is not supported. It would mostly work, but you'd risk snapshots occurring in the middle of the backup process. This could cause corruption of the database dumps, which would be bad.
+## Notes
+
+Backing up multiple bottlenose instances to the same server is not supported. It would mostly work, but you'd risk snapshots occurring in the middle of the backup process. This could cause corruption of the database dumps, which would be bad. This could be fixed by setting up a seperate btrfs subvolume mount and snapper config for each Bottlenose instance, but that's not currently supported.
