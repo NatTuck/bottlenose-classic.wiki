@@ -7,6 +7,8 @@ Bottlenose will soon support automatic remote backups to a properly configured L
 ### Set up the Backup Server
 
 * Get a server with enough disk space.
+ * Backups with this system should be very efficient, but you still probably want
+   twice as much disk space as your Bottlenose install w/ user data.
  * A VPS is fine, *if* it lets you install an OS with a non-standard filesystem.
 * Install Ubuntu Server 14.04, selecting 'btrfs' as the file system.
  * One root partition is fine, Ubuntu will create a @home subvolume for /home
