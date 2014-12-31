@@ -33,3 +33,5 @@ Bottlenose will soon support automatic remote backups to a properly configured L
 * Set the backup login to be "your_user@your_backup_server".
 * Double check that the cronjob to run the backup process is set up by running "crontab -l"
   on the Bottlenose server as the bottlenose user.
+
+Note: Backing up multiple bottlenose instances to the same server is not supported. It would mostly work, but you'd risk snapshots occurring in the middle of the backup process. Worst case is that *every* snapshot has an arbitrary subset of (n-1) corrupt backups.
