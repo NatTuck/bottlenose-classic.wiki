@@ -28,6 +28,7 @@
 * git clone https://github.com/NatTuck/bottlenose.git
 * cd bottlenose
 * bundle install
+* rake db:create
 * rake db:migrate
 * rake install
 * whenever -i
