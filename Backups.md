@@ -11,14 +11,14 @@ Bottlenose will soon support automatic remote backups to a properly configured L
    twice as much disk space as your Bottlenose install w/ user data.
  * A VPS is fine, *if* it lets you install an OS with a non-standard filesystem.
 * Install Ubuntu Server 14.04, selecting 'btrfs' as the file system.
- * One root partition is fine, Ubuntu will create a @home subvolume for /home
- * Creating a separate btrfs /home partition is fine too.
+ * One root partition is fine, creating a separate btrfs /home partition is fine too.
  * Remember to make a swap partition, since btrfs doesn't play nice with swap files.
-* Run these as root:
- * apt-get install openssh-server snapper
- * snapper create-config /home
- * chmod a+rx /home/.snapshots
-* Edit the /etc/snapper/configs/root and set / verify these settings:
+* Install some software:
+ * sudo apt-get install openssh-server snapper
+* Create your new user.
+ * Make their home directory a btrfs subvolume.
+ * Create a snapper config named after the user for their home directory.
+* Edit the /etc/snapper/configs/new_user and set / verify these settings:
  * ALLOW_USERS="your_user"
  * NUMBER_CLEANUP="no"
  * TIMELINE_CREATE="no"
