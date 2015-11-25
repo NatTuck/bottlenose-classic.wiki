@@ -18,3 +18,6 @@
  - Move to systemd-nspawn, which allows a full separate container for user code.
  - Allow multiple sandbox templates with different versions of software. (e.g. a Java 7 vs. Java 8 container)
 
+# Teachers
+ - Add a "teacher" flag to users.
+ - Teachers can create courses, which sets them as the teacher.
