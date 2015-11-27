@@ -1,13 +1,6 @@
 # Courses
-- Remove questions_due_time
 - Add default_score_policy
 - Change default sub_max_size to 5.0 megs.
-
-#Registration, Course:
- - Split status displays by bucket.
-
-# UI:
- - Think about and cleanup.
 
 # About / Doc:
  - Describe basic mental model.
