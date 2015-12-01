@@ -24,3 +24,5 @@ New Teams
  - Random
  - Sorted by Score
 
+Edit Teams
+ - CRUD
