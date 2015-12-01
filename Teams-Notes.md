@@ -6,6 +6,7 @@ Course:
 
 Teams
  - Course
+ - Start Date
 
 TeamUsers
  - Team
