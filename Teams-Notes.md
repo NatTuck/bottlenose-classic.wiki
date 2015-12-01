@@ -1,10 +1,11 @@
+# Database
+
 Course:
  - Min / Max Team Size
  - Team Policy [Instructor, Self]
 
 Teams
  - Course
- - 
 
 TeamUsers
  - Team
@@ -15,3 +16,10 @@ Submission
 
 Buckets
  - Team Submissions?
+
+# Functionality
+
+New Teams
+ - Random
+ - Sorted by Score
+
