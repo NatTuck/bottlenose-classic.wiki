@@ -21,8 +21,9 @@ Buckets
 # Functionality
 
 New Teams
- - Random
- - Sorted by Score
+ - For now: Paste in a list
+ - Future: Random
+ - Future: Sorted by Score
 
 Edit Teams
  - CRUD
