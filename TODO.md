@@ -1,6 +1,8 @@
+# Teams
+ - Update all scores on input in assignments/show
+
 # Courses
-- Add default_score_policy
-- Change default sub_max_size to 5.0 megs.
+ - Add default_score_policy (e.g. teacher-override, teacher-only, 50/50)
 
 # About / Doc:
  - Describe basic mental model.
