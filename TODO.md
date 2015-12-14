@@ -1,6 +1,3 @@
-# Teams
- - Update all scores on input in assignments/show
-
 # Courses
  - Add default_score_policy (e.g. teacher-override, teacher-only, 50/50)
 
