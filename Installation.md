@@ -1,5 +1,31 @@
 # Bottlenose Installation
 
+## Server Setup
+
+* Get an Ubuntu 16.04 server with root access.
+  * You want at least 4G of RAM and (user submissions + 10G) of disk space
+* Install Passenger with Nginx
+  * https://www.phusionpassenger.com
+* Create a "bottlenose" user.
+* Install RVM as "bottlenose"
+  * http://rvm.io/
+* Install latest stable Ruby with RVM
+  * Make sure to rvm use --default it.
+* Install postgresql (server, client, and libpq-dev)
+* Create the bottlenose database user
+ * sudo su - postgres
+ * createuser -d bottlenose
+* Clone Bottlenose into ~bottlenose
+* gem install bundler; bundle install
+  * capybara-webkit is for testing, it requires libqtwebkit-dev, or can be commented out of the Gemfile for production
+* Create database
+  * RAILS_ENV=production rake db:create
+* Load schema, generate assets
+  * RAILS_ENV=production rake upgrade
+* ... more
+
+# Bottlenose Installation (old instructions)
+
 ## Setting up the Server
 
 * Get an Ubuntu 14.04 server with root access. 
