@@ -4,6 +4,7 @@
 
 * Get an Ubuntu 16.04 server with root access.
   * You want at least 4G of RAM and (user submissions + 10G) of disk space
+  * Must have btrfs filesystem for decent auto-grading performance
 * Install Passenger with Nginx
   * https://www.phusionpassenger.com
 * Create a "bottlenose" user.
@@ -22,6 +23,10 @@
   * RAILS_ENV=production rake db:create
 * Load schema, generate assets
   * RAILS_ENV=production rake upgrade
+* Set up for auto-grading
+  * sudo adduser bottlenose lxd ; relog
+  * sudo dpkg-reconfigure -p medium lxd ; setup network bridge
+  * cd ~/bottlenose/grading ; ./setup-base.sh
 * ... more
 
 # Bottlenose Installation (old instructions)
